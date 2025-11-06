@@ -1,0 +1,123 @@
+:root {
+  --color-primario: #0077b6;
+  --color-secundario: #023e8a;
+  --color-fondo: #f1f5f9;
+  --color-texto: #333;
+  --color-resaltado: #caf0f8;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background: var(--color-primario);
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header .rol {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.foto-perfil {
+  width: 180px;           /* tamaño tipo carnet */
+  height: 180px;         /* proporción vertical */
+  border-radius: 8px;    /* esquinas suaves */
+  object-fit: cover;
+  border: 2px solid white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.info-header {
+  flex: 1;
+  text-align: left;
+}
+
+nav button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: var(--color-secundario);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: var(--color-resaltado);
+  color: var(--color-secundario);
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+section {
+  background: white;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: var(--color-secundario);
+  border-bottom: 2px solid var(--color-primario);
+  padding-bottom: 0.3rem;
+}
+
+.lista-habilidades {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+}
+
+.skill {
+  background: var(--color-primario);
+  color: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.skill.resaltado {
+  background: var(--color-resaltado);
+  color: var(--color-secundario);
+}
+
+footer {
+  text-align: center;
+  background: var(--color-secundario);
+  color: white;
+  padding: 1rem 0;
+}
+
+footer a {
+  color: #90e0ef;
+  text-decoration: none;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Responsivo */
+@media (max-width: 600px) {
+  nav button {
+    display: block;
+    width: 100%;
+    margin: 0.3rem 0;
+  }
+}
